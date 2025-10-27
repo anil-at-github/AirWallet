@@ -1,0 +1,30 @@
+# Logs
+server.log
+*.log
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Cache
+cache/
+*.cache
+
+# Session files
+sessions/
+
